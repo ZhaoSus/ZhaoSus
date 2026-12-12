@@ -4,7 +4,7 @@
 I am a professional Android Developer and a software architect.
 
 - 🔭 I’m starting a business in <b>Hai Nan, China.</b>
-- 🌱 I’m Lazy C/C++ & Java Learner, Kernel Hacker, Android Developer and n๑๑b.
+- 🌱 I’m Lazy C/C++ & Java Learner,Kernel developer,Android Developer and n๑๑b.
 
 <!--
 **ZhaoSus/ZhaoSus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
