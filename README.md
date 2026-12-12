@@ -4,7 +4,7 @@
 I am a professional Android Developer and a software architect.
 
 - 🔭 I’m starting a business in <b>Hai Nan, China.</b>
-- 🌱 I’m currently working on cloud phone and cloud game.
+- 🌱 I’m currently continuously developing kernel modules.
 
 <!--
 **ZhaoSus/ZhaoSus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
