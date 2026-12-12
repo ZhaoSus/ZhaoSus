@@ -1,8 +1,6 @@
 👻 Hey!
 <img align="right" src="https://github-readme-stats-one-bice.vercel.app/api?username=ZhaoSus&show_icons=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
 
-I am a professional Android Developer and a software architect.
-
 - 🔭 I’m starting a business in <b>HaiNan,China.</b>
 - 🌱 I’m Lazy C/C++ & Java Learner,Kernel developer,Android Developer and n๑๑b.
 
